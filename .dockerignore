@@ -1,0 +1,17 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+.venv
+venv
+.git
+.gitignore
+.idea
+.vscode
+**/__pycache__
+.coverage
+htmlcov
+pytest-cache
+.mypy_cache
